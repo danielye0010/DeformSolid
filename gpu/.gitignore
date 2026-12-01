@@ -1,0 +1,11 @@
+/build*/
+/dist/
+/.work/
+/.venv/
+__pycache__/
+*.py[cod]
+/docs/*.aux
+/docs/*.log
+/docs/*.out
+/runs/
+/E5_E6_HANDOFF.md

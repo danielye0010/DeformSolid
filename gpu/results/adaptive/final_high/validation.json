@@ -1,0 +1,642 @@
+[
+  {
+    "case": "identity_four_hole",
+    "cells": 4096,
+    "route": "dense_cpu",
+    "queries": 16785409,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7584346412969469,
+    "perimeter": 4.088613151990775,
+    "hole_areas": [
+      0.0007669298234526251,
+      0.001725667714235879,
+      0.002348847055069589,
+      0.0023488470550696444
+    ]
+  },
+  {
+    "case": "identity_four_hole",
+    "cells": 4096,
+    "route": "dense_cuda",
+    "queries": 16785409,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7584346412969469,
+    "perimeter": 4.088613151990775,
+    "hole_areas": [
+      0.0007669298234526251,
+      0.001725667714235879,
+      0.002348847055069589,
+      0.0023488470550696444
+    ]
+  },
+  {
+    "case": "identity_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cpu_global",
+    "queries": 109395,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7584346412969469,
+    "perimeter": 4.088613151990775,
+    "hole_areas": [
+      0.0007669298234526251,
+      0.001725667714235879,
+      0.002348847055069589,
+      0.0023488470550696444
+    ]
+  },
+  {
+    "case": "identity_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cpu_local",
+    "queries": 109395,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7584346412969469,
+    "perimeter": 4.088613151990775,
+    "hole_areas": [
+      0.0007669298234526251,
+      0.001725667714235879,
+      0.002348847055069589,
+      0.0023488470550696444
+    ]
+  },
+  {
+    "case": "identity_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cuda_global",
+    "queries": 109395,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7584346412969469,
+    "perimeter": 4.088613151990775,
+    "hole_areas": [
+      0.0007669298234526251,
+      0.001725667714235879,
+      0.002348847055069589,
+      0.0023488470550696444
+    ]
+  },
+  {
+    "case": "identity_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cuda_local",
+    "queries": 109395,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7584346412969469,
+    "perimeter": 4.088613151990775,
+    "hole_areas": [
+      0.0007669298234526251,
+      0.001725667714235879,
+      0.002348847055069589,
+      0.0023488470550696444
+    ]
+  },
+  {
+    "case": "identity_four_hole",
+    "cells": 4096,
+    "route": "device_enclosure_global",
+    "queries": 109395,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 109395,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7584346412969469,
+    "perimeter": 4.088613151990775,
+    "hole_areas": [
+      0.0007669298234526251,
+      0.001725667714235879,
+      0.002348847055069589,
+      0.0023488470550696444
+    ]
+  },
+  {
+    "case": "identity_four_hole",
+    "cells": 4096,
+    "route": "device_enclosure_local",
+    "queries": 109395,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 109395,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7584346412969469,
+    "perimeter": 4.088613151990775,
+    "hole_areas": [
+      0.0007669298234526251,
+      0.001725667714235879,
+      0.002348847055069589,
+      0.0023488470550696444
+    ]
+  },
+  {
+    "case": "mild_four_hole",
+    "cells": 4096,
+    "route": "dense_cpu",
+    "queries": 16785409,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.758227872105834,
+    "perimeter": 4.125673590184301,
+    "hole_areas": [
+      0.0007384758121552204,
+      0.0017730668182867615,
+      0.0024244860393512896,
+      0.0024248566874221222
+    ]
+  },
+  {
+    "case": "mild_four_hole",
+    "cells": 4096,
+    "route": "dense_cuda",
+    "queries": 16785409,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.758227872105834,
+    "perimeter": 4.125673590184301,
+    "hole_areas": [
+      0.0007384758121552204,
+      0.0017730668182867615,
+      0.0024244860393512896,
+      0.0024248566874221222
+    ]
+  },
+  {
+    "case": "mild_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cpu_global",
+    "queries": 167514,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.758227872105834,
+    "perimeter": 4.125673590184301,
+    "hole_areas": [
+      0.0007384758121552204,
+      0.0017730668182867615,
+      0.0024244860393512896,
+      0.0024248566874221222
+    ]
+  },
+  {
+    "case": "mild_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cpu_local",
+    "queries": 144891,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.758227872105834,
+    "perimeter": 4.125673590184301,
+    "hole_areas": [
+      0.0007384758121552204,
+      0.0017730668182867615,
+      0.0024244860393512896,
+      0.0024248566874221222
+    ]
+  },
+  {
+    "case": "mild_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cuda_global",
+    "queries": 167514,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.758227872105834,
+    "perimeter": 4.125673590184301,
+    "hole_areas": [
+      0.0007384758121552204,
+      0.0017730668182867615,
+      0.0024244860393512896,
+      0.0024248566874221222
+    ]
+  },
+  {
+    "case": "mild_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cuda_local",
+    "queries": 144891,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.758227872105834,
+    "perimeter": 4.125673590184301,
+    "hole_areas": [
+      0.0007384758121552204,
+      0.0017730668182867615,
+      0.0024244860393512896,
+      0.0024248566874221222
+    ]
+  },
+  {
+    "case": "mild_four_hole",
+    "cells": 4096,
+    "route": "device_enclosure_global",
+    "queries": 167514,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 167514,
+    "components": 1,
+    "holes": 4,
+    "area": 0.758227872105834,
+    "perimeter": 4.125673590184301,
+    "hole_areas": [
+      0.0007384758121552204,
+      0.0017730668182867615,
+      0.0024244860393512896,
+      0.0024248566874221222
+    ]
+  },
+  {
+    "case": "mild_four_hole",
+    "cells": 4096,
+    "route": "device_enclosure_local",
+    "queries": 144891,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 144891,
+    "components": 1,
+    "holes": 4,
+    "area": 0.758227872105834,
+    "perimeter": 4.125673590184301,
+    "hole_areas": [
+      0.0007384758121552204,
+      0.0017730668182867615,
+      0.0024244860393512896,
+      0.0024248566874221222
+    ]
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 4096,
+    "route": "dense_cpu",
+    "queries": 16785409,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7566434302605168,
+    "perimeter": 4.22051799821154,
+    "hole_areas": [
+      0.0007310449017713105,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 4096,
+    "route": "dense_cuda",
+    "queries": 16785409,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7566434302605168,
+    "perimeter": 4.22051799821154,
+    "hole_areas": [
+      0.0007310449017713105,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cpu_global",
+    "queries": 959526,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7566434302605168,
+    "perimeter": 4.22051799821154,
+    "hole_areas": [
+      0.0007310449017713105,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cpu_local",
+    "queries": 309653,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7566434302605168,
+    "perimeter": 4.22051799821154,
+    "hole_areas": [
+      0.0007310449017713105,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cuda_global",
+    "queries": 959526,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7566434302605168,
+    "perimeter": 4.22051799821154,
+    "hole_areas": [
+      0.0007310449017713105,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 4096,
+    "route": "adaptive_cuda_local",
+    "queries": 309653,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7566434302605168,
+    "perimeter": 4.22051799821154,
+    "hole_areas": [
+      0.0007310449017713105,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 4096,
+    "route": "device_enclosure_global",
+    "queries": 959526,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 959526,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7566434302605168,
+    "perimeter": 4.22051799821154,
+    "hole_areas": [
+      0.0007310449017713105,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 4096,
+    "route": "device_enclosure_local",
+    "queries": 309653,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 309653,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7566434302605168,
+    "perimeter": 4.22051799821154,
+    "hole_areas": [
+      0.0007310449017713105,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 4096,
+    "route": "dense_cpu",
+    "queries": 16785409,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7573288409512356,
+    "perimeter": 4.1483748480923275,
+    "hole_areas": [
+      4.563421105249765e-05,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 4096,
+    "route": "dense_cuda",
+    "queries": 16785409,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7573288409512356,
+    "perimeter": 4.1483748480923275,
+    "hole_areas": [
+      4.563421105249765e-05,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 4096,
+    "route": "adaptive_cpu_global",
+    "queries": 945712,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7573288409512356,
+    "perimeter": 4.1483748480923275,
+    "hole_areas": [
+      4.563421105249765e-05,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 4096,
+    "route": "adaptive_cpu_local",
+    "queries": 306268,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7573288409512356,
+    "perimeter": 4.1483748480923275,
+    "hole_areas": [
+      4.563421105249765e-05,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 4096,
+    "route": "adaptive_cuda_global",
+    "queries": 945712,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7573288409512356,
+    "perimeter": 4.1483748480923275,
+    "hole_areas": [
+      4.563421105249765e-05,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 4096,
+    "route": "adaptive_cuda_local",
+    "queries": 306268,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 0,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7573288409512356,
+    "perimeter": 4.1483748480923275,
+    "hole_areas": [
+      4.563421105249765e-05,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 4096,
+    "route": "device_enclosure_global",
+    "queries": 945712,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 945712,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7573288409512356,
+    "perimeter": 4.1483748480923275,
+    "hole_areas": [
+      4.563421105249765e-05,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 4096,
+    "route": "device_enclosure_local",
+    "queries": 306268,
+    "sign_mismatches": 0,
+    "false_pruned_corner_incidents": 0,
+    "max_contour_coordinate_delta": 0.0,
+    "device_enclosure_rows_cross_checked": 306268,
+    "components": 1,
+    "holes": 4,
+    "area": 0.7573288409512356,
+    "perimeter": 4.1483748480923275,
+    "hole_areas": [
+      4.563421105249765e-05,
+      0.0017853990373718487,
+      0.00250146875220357,
+      0.0025026708027721667
+    ]
+  }
+]

@@ -1,0 +1,260 @@
+[
+  {
+    "case": "strong_four_hole",
+    "cells": 512,
+    "nodes": 263169,
+    "invalid_nodes": 0,
+    "max_residual_inf": 9.992007221626409e-15,
+    "e1_samples": 8192,
+    "e1_max_field_gap": 0.0,
+    "e1_max_source_gap": 0.0,
+    "e1_guarded_sign_mismatch": 0,
+    "e1_status_mismatch": 0,
+    "python_sample_max_field_gap": 1.6653345369377348e-16,
+    "python_sample_sign_mismatch": 0,
+    "e0_saved_dense_max_field_gap": 2.498001805406602e-16,
+    "e0_saved_dense_sign_mismatch": 0,
+    "e0_corner_samples": {
+      "global": {
+        "nodes": 106451,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      },
+      "local": {
+        "nodes": 52912,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      }
+    },
+    "geometry_vs_e1": {
+      "contour_to_reference_max": 1.2298413542800504e-16,
+      "reference_to_contour_max": 0.0,
+      "hausdorff_sampled": 1.2298413542800504e-16,
+      "area": 0.7566552413688103,
+      "perimeter": 4.2161967091518875,
+      "components": 1,
+      "holes": 4,
+      "area_absolute_error": 0.0,
+      "perimeter_absolute_error": 0.0,
+      "topology_matches": true
+    },
+    "passed": true
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 1024,
+    "nodes": 1050625,
+    "invalid_nodes": 0,
+    "max_residual_inf": 9.992007221626409e-15,
+    "e1_samples": 8192,
+    "e1_max_field_gap": 0.0,
+    "e1_max_source_gap": 0.0,
+    "e1_guarded_sign_mismatch": 0,
+    "e1_status_mismatch": 0,
+    "python_sample_max_field_gap": 1.1102230246251565e-16,
+    "python_sample_sign_mismatch": 0,
+    "e0_saved_dense_max_field_gap": 2.498001805406602e-16,
+    "e0_saved_dense_sign_mismatch": 0,
+    "e0_corner_samples": {
+      "global": {
+        "nodes": 225857,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      },
+      "local": {
+        "nodes": 91359,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      }
+    },
+    "geometry_vs_e1": {
+      "contour_to_reference_max": 1.229443770235058e-16,
+      "reference_to_contour_max": 0.0,
+      "hausdorff_sampled": 1.229443770235058e-16,
+      "area": 0.7566461959343801,
+      "perimeter": 4.219115297308763,
+      "components": 1,
+      "holes": 4,
+      "area_absolute_error": 0.0,
+      "perimeter_absolute_error": 0.0,
+      "topology_matches": true
+    },
+    "passed": true
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 2048,
+    "nodes": 4198401,
+    "invalid_nodes": 0,
+    "max_residual_inf": 9.995476668578362e-15,
+    "e1_samples": 8192,
+    "e1_max_field_gap": 0.0,
+    "e1_max_source_gap": 0.0,
+    "e1_guarded_sign_mismatch": 0,
+    "e1_status_mismatch": 0,
+    "python_sample_max_field_gap": 1.1102230246251565e-16,
+    "python_sample_sign_mismatch": 0,
+    "e0_saved_dense_max_field_gap": 9.520162436160717e-15,
+    "e0_saved_dense_sign_mismatch": 0,
+    "e0_corner_samples": {
+      "global": {
+        "nodes": 468586,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      },
+      "local": {
+        "nodes": 165033,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      }
+    },
+    "geometry_vs_e1": {
+      "contour_to_reference_max": 1.229795362543387e-16,
+      "reference_to_contour_max": 0.0,
+      "hausdorff_sampled": 1.229795362543387e-16,
+      "area": 0.7566439486972147,
+      "perimeter": 4.219821663054176,
+      "components": 1,
+      "holes": 4,
+      "area_absolute_error": 0.0,
+      "perimeter_absolute_error": 0.0,
+      "topology_matches": true
+    },
+    "passed": true
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 512,
+    "nodes": 263169,
+    "invalid_nodes": 0,
+    "max_residual_inf": 9.992007221626409e-15,
+    "e1_samples": 8192,
+    "e1_max_field_gap": 0.0,
+    "e1_max_source_gap": 0.0,
+    "e1_guarded_sign_mismatch": 0,
+    "e1_status_mismatch": 0,
+    "python_sample_max_field_gap": 1.6653345369377348e-16,
+    "python_sample_sign_mismatch": 0,
+    "e0_saved_dense_max_field_gap": 2.498001805406602e-16,
+    "e0_saved_dense_sign_mismatch": 0,
+    "e0_corner_samples": {
+      "global": {
+        "nodes": 105624,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      },
+      "local": {
+        "nodes": 52398,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      }
+    },
+    "geometry_vs_e1": {
+      "contour_to_reference_max": 1.2298413542800504e-16,
+      "reference_to_contour_max": 0.0,
+      "hausdorff_sampled": 1.2298413542800504e-16,
+      "area": 0.7573407930945346,
+      "perimeter": 4.143535811486047,
+      "components": 1,
+      "holes": 4,
+      "area_absolute_error": 0.0,
+      "perimeter_absolute_error": 0.0,
+      "topology_matches": true
+    },
+    "passed": true
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 1024,
+    "nodes": 1050625,
+    "invalid_nodes": 0,
+    "max_residual_inf": 9.992007221626409e-15,
+    "e1_samples": 8192,
+    "e1_max_field_gap": 0.0,
+    "e1_max_source_gap": 0.0,
+    "e1_guarded_sign_mismatch": 0,
+    "e1_status_mismatch": 0,
+    "python_sample_max_field_gap": 1.1102230246251565e-16,
+    "python_sample_sign_mismatch": 0,
+    "e0_saved_dense_max_field_gap": 2.498001805406602e-16,
+    "e0_saved_dense_sign_mismatch": 0,
+    "e0_corner_samples": {
+      "global": {
+        "nodes": 223622,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      },
+      "local": {
+        "nodes": 90192,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      }
+    },
+    "geometry_vs_e1": {
+      "contour_to_reference_max": 1.229443770235058e-16,
+      "reference_to_contour_max": 0.0,
+      "hausdorff_sampled": 1.229443770235058e-16,
+      "area": 0.7573316423972528,
+      "perimeter": 4.146860681029041,
+      "components": 1,
+      "holes": 4,
+      "area_absolute_error": 0.0,
+      "perimeter_absolute_error": 0.0,
+      "topology_matches": true
+    },
+    "passed": true
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 2048,
+    "nodes": 4198401,
+    "invalid_nodes": 0,
+    "max_residual_inf": 9.995476668578362e-15,
+    "e1_samples": 8192,
+    "e1_max_field_gap": 0.0,
+    "e1_max_source_gap": 0.0,
+    "e1_guarded_sign_mismatch": 0,
+    "e1_status_mismatch": 0,
+    "python_sample_max_field_gap": 1.1102230246251565e-16,
+    "python_sample_sign_mismatch": 0,
+    "e0_saved_dense_max_field_gap": 9.520162436160717e-15,
+    "e0_saved_dense_sign_mismatch": 0,
+    "e0_corner_samples": {
+      "global": {
+        "nodes": 462867,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      },
+      "local": {
+        "nodes": 163061,
+        "max_field_gap": 2.498001805406602e-16,
+        "validity_mismatch": 0,
+        "outside_saved_interval": 0
+      }
+    },
+    "geometry_vs_e1": {
+      "contour_to_reference_max": 1.229795362543387e-16,
+      "reference_to_contour_max": 0.0,
+      "hausdorff_sampled": 1.229795362543387e-16,
+      "area": 0.7573293565061749,
+      "perimeter": 4.147656780027351,
+      "components": 1,
+      "holes": 4,
+      "area_absolute_error": 0.0,
+      "perimeter_absolute_error": 0.0,
+      "topology_matches": true
+    },
+    "passed": true
+  }
+]

@@ -1,0 +1,123 @@
+{
+  "sizes": [
+    4096
+  ],
+  "cases": [
+    {
+      "name": "identity_four_hole",
+      "model": 0,
+      "radius": 0.015625,
+      "window": [
+        -0.125,
+        -0.125,
+        1.125,
+        1.125
+      ]
+    },
+    {
+      "name": "mild_four_hole",
+      "model": 2,
+      "radius": 0.015625,
+      "window": [
+        -0.125,
+        -0.125,
+        1.125,
+        1.125
+      ]
+    },
+    {
+      "name": "strong_four_hole",
+      "model": 3,
+      "radius": 0.015625,
+      "window": [
+        -0.125,
+        -0.125,
+        1.125,
+        1.125
+      ]
+    },
+    {
+      "name": "strong_small_hole",
+      "model": 3,
+      "radius": 0.00390625,
+      "window": [
+        -0.125,
+        -0.125,
+        1.125,
+        1.125
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "name": "dense_cpu",
+      "mode": 0,
+      "local": false
+    },
+    {
+      "name": "dense_cuda",
+      "mode": 2,
+      "local": false
+    },
+    {
+      "name": "adaptive_cpu_global",
+      "mode": 1,
+      "local": false
+    },
+    {
+      "name": "adaptive_cpu_local",
+      "mode": 1,
+      "local": true
+    },
+    {
+      "name": "adaptive_cuda_global",
+      "mode": 3,
+      "local": false
+    },
+    {
+      "name": "adaptive_cuda_local",
+      "mode": 3,
+      "local": true
+    },
+    {
+      "name": "device_enclosure_global",
+      "mode": 4,
+      "local": false
+    },
+    {
+      "name": "device_enclosure_local",
+      "mode": 4,
+      "local": true
+    }
+  ],
+  "repeats": 7,
+  "warmups": 2,
+  "threads": 12,
+  "order": "randomized route blocks and fresh buffers",
+  "clean_timing": true,
+  "seed": 4104,
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "contourpy": "1.0.7",
+  "library": "/mnt/d/deformrep/gpu_e4/build-wsl/libe4.so",
+  "cpu_affinity": [
+    0
+  ],
+  "omp": {
+    "OMP_PROC_BIND": "spread",
+    "OMP_PLACES": "threads",
+    "OMP_WAIT_POLICY": "PASSIVE"
+  },
+  "source_sha256": {
+    "analyze.py": "7a868b04bc70fd34048cce229c4ced04079bbed6fa59a0d9286183556042794a",
+    "e4.h": "4b7125e4907945b1826c45551a903e7df1ccf9c1e0f0487acc078a36fbe6c946",
+    "experiment.cpp": "4d76bfb40b85c310632bd921670a6b68219e0406ea11970cc56052c833697bc0",
+    "interval.h": "07761bc91acc4255ce770f70478f84d2a2d6fe957394fce298cbaa8cfbd47ac9",
+    "qualify.cu": "f02b5eded14b534d584f4f62b066d6199b1eb2f0cec01d3181293898e24fa5bc",
+    "replay.py": "45ce311a4117bc5209c18f0d3043fd6c7ceccc1e9d44551dd7b756ca7a1fd4bf",
+    "run.py": "ce0817e73acb5cd6c17eef2223a189690a605f91e48d9231e334e72969fb18db",
+    "transfer_probe.py": "60bba99a630c103145d74e8f236895d742f9db5be02e48da912cc3233e95fe28"
+  },
+  "scope": "Native evaluation through common ContourPy zero polylines. Geometry grouping, disk and validation are untimed."
+}

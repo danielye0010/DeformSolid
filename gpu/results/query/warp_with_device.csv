@@ -1,0 +1,5 @@
+NVIDIA GeForce RTX 5070 Ti sm=120 sms=70 runtime=12080 driver=13050 memory_bytes=17066360832
+workload,points,mean_newton_iterations,warp_iteration_lane_fraction,points_with_fallbacks,one_time_order_ms
+dense_four,1050625,2.2602251041046997,0.93570279105249221,0,0
+scattered_xyz,1050625,1.7423438429506246,0.49689196525515744,0,0
+ordered_xyz,1050625,1.7423438429506246,0.78526091999780367,0,23.389531999999999

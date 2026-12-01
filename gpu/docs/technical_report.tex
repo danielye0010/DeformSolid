@@ -1,0 +1,114 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.67in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,xcolor}
+\definecolor{ink}{HTML}{18354B}
+\definecolor{muted}{HTML}{465C6A}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.5em}
+\setlength{\emergencystretch}{1em}
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\heading}[1]{\vspace{.4em}{\large\bfseries\color{ink}#1}\par\vspace{.1em}}
+\newcommand{\pageheading}[1]{{\LARGE\bfseries\color{ink}#1}\par\vspace{.35em}}
+\newcommand{\figurecaption}[1]{\stepcounter{figure}\par\vspace{3pt}%
+    \parbox{.97\linewidth}{\small\textbf{Figure \thefigure.} #1}\par}
+\newcommand{\tablecaption}[1]{\stepcounter{table}\par\vspace{3pt}%
+    \parbox{.97\linewidth}{\small\textbf{Table \thetable.} #1}\par}
+\newcommand{\fig}[3]{%
+  \begin{center}%
+    \includegraphics[width=#1\linewidth]{#2}%
+    \figurecaption{#3}%
+  \end{center}%
+}
+\pdfinfo{/Title (DeformSolid GPU) /Subject (FP64 CUDA queries and adaptive contour evaluation)}
+
+\begin{document}
+{\fontsize{31}{35}\selectfont\bfseries\color{ink}DeformSolid GPU}\par
+{\large\color{muted}FP64 geometric queries, CUDA optimization, and adaptive evaluation}\par
+\vspace{.25em}
+
+DeformSolid represents a deformed solid by mapping world-space queries back to a simple reference shape. The CUDA implementation accelerates this inverse query while preserving the native C++ results. Dense evaluation is the default. An adaptive section experiment measures when skipping queries offsets the cost of smaller, irregular GPU batches.
+
+\begin{center}
+\includegraphics[width=.88\linewidth,trim=0 0 0 1.08in,clip]{../assets/deformsolid-gpu-preview.png}
+\figurecaption{The archived four-hole mesh and its strong-deformation section at $z=0.52$. The section used a $2048^2$ cell grid and matched the dense CPU contour.}
+\end{center}
+
+\heading{The geometric query}
+The deformation map is $\Phi(X)=X+u(\operatorname{clamp}_{[0,1]^3}X)$, where $u$ is piecewise trilinear on a structured Q1 grid. Damped Newton iteration solves $\Phi(X)=y$ for the world-space point $y$. The field combines the reference box $[\ell,h]$ with cylindrical through-holes of radii $r_j$ and centers $c_j$,
+\[
+f(y)= \max\!\left\{
+    \max_k(\ell_k-X_k,\;X_k-h_k),\;
+    \max_j\!\left(r_j-\|X_{xy}-c_j\|_2\right)
+\right\},\qquad X=\Phi^{-1}(y).
+\]
+A negative value denotes material. The CPU and CUDA paths use the same FP64 stopping criteria, reference field, and failure codes. Compact batches return the field, status, and a guarded sign. Full batches add the inverse coordinates and residuals.
+
+\heading{Numerical validation}
+Native C++ and CUDA agreed exactly on the compared fields, inverse coordinates, residuals, and classifications for six strong-deformation grids totaling 11,024,390 nodes. The largest difference against the archived E0 dense field was $9.52\times10^{-15}$, with zero sign mismatches. Controls covered the finite-element interfaces, exterior clamping, invalid inputs, and injected or solver-budget failures.
+
+\newpage
+\pageheading{Dense query scaling}
+The native query benchmark times a batch up to the result buffer. It uses preallocated buffers and resident model parameters. GPU host wall time includes submission, transfers, and synchronization. CUDA events separate the kernel and transfers. The experiment used an RTX 5070 Ti with CUDA 12.8.1 under WSL2 Ubuntu 24.04. The Ryzen 7 9800X3D exposed six cores and 12 threads to WSL.
+
+\fig{1}{figures/throughput.pdf}{Compact-output throughput across 4,225 to 4,198,401 queries. Points and whiskers report medians and interquartile ranges over seven measurements after three warmups.}
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Workload & C++ 1T & C++ 12T & H$\to$D & Kernel & D$\to$H & CUDA wall\\
+\midrule
+Dense, standard hole, compact & 737.18 & 88.32 & --- & 12.49 & 0.80 & 13.56\\
+Dense, small hole, compact & 723.35 & 85.89 & --- & 13.18 & 0.79 & 14.05\\
+Scattered XYZ, compact & 700.10 & 70.27 & 1.75 & 20.53 & 0.79 & 23.28\\
+Dense, standard hole, full & 858.54 & 90.04 & --- & 12.72 & 8.57 & 21.38\\
+\bottomrule
+\end{tabular}
+\tablecaption{Query-backend medians in milliseconds at 4,198,401 queries. Individual phase medians may sum differently from the wall-time median.}
+\end{center}
+
+\heading{Data layout}
+One thread evaluates each query. Structure-of-arrays buffers give adjacent threads contiguous coordinates and result lanes. Dense grids derive their coordinates from the thread's lattice index and upload no coordinates. Scattered XYZ uploads 24 bytes per point. Compact outputs use 10 bytes per point, compared with 116 for full diagnostics.
+
+At the largest standard-hole grid, full output returned 487 MB in 8.57 ms. Compact output returned 42 MB in 0.80 ms and reached 309.7 million queries per second end to end, a $6.51\times$ speedup over 12 C++ threads. The scattered XYZ batch reached $3.02\times$ with the same compact return format.
+
+\newpage
+\pageheading{Kernel and transfer optimization}
+\fig{1}{figures/profiling.pdf}{Query and transfer phases for the largest batches, plus a kernel tuning comparison near one million queries. The ordered XYZ bars exclude host reordering. The four-stream point comes from a separate nine-repeat trial.}
+
+\heading{Specializing the small linear solve}
+The indexed solve in the strong Q1 path selected pivots that always preserved row order for this map. The first diagonal entry is at least $29/32$, while the other entries in its column have magnitude at most $9/32$. After one elimination step the second pivot exceeds $0.7607$ and the remaining candidate stays below $0.4268$. A scalar path therefore keeps E1's row order for the strong map. Other maps retain pivoting.
+
+The specialization also evaluates the Q1 tent pieces in registers. For compact output, the compiler reported 66 registers and zero stack bytes per thread, compared with 77 registers and 128 stack bytes for the indexed kernel. Kernel time fell by about 6\% on dense queries and 9\% on scattered XYZ with 128 threads per block. A sweep from 64 to 512 threads per block showed small differences.
+
+\heading{Divergence and overlap}
+The Newton iteration counts give a warp-lane utilization proxy. Dense batches used about 94\% of the available Newton-loop lane slots, compared with 50\% for scattered points. Grouping those points by spatial bin raised the proxy to 79\% and reduced the specialized kernel time from 4.69 to 3.08 ms. The host reorder took 23.39 ms, so the interface keeps caller order.
+
+Splitting a full-output dense grid into four streams reduced median wall time from 21.13 to 14.07 ms. Nsight Systems measured 6.63 ms of median compute/download overlap. Eight streams gave a similar median time. Nsight Compute hardware counters were unavailable on the host. The divergence results come from observed iteration counts.
+
+\newpage
+\pageheading{Dense and adaptive contours}
+The adaptive route uses the same field on a dyadic lattice. It caches corner IDs and sends sorted batches of new IDs to the backend. An independent FP64 enclosure checks the forward residual at each returned inverse candidate. If its upper bound is $R$ and the displacement bound is $q<1$, the inverse error is at most $R/(1-q)$. A tile is skipped only when all four corner intervals have the same sign and each margin exceeds the tile variation bound. Failed candidates retain their incident cells as unknown.
+
+\fig{1}{figures/crossover.pdf}{End-to-end speedup against the dense backend of the same kind. These timings include scheduling, raster assembly, transfers as applicable, and common ContourPy extraction. Each point uses seven measurements after two warmups with fresh staging buffers.}
+
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Case & Dense CPU & Local CPU & Dense CUDA & Device enclosure\\
+\midrule
+Mild, standard hole, $2048^2$ & 106.94 & 45.14 & 49.73 & 34.99 (global)\\
+Strong, standard hole, $2048^2$ & 113.73 & 63.63 & 46.17 & 45.21 (local)\\
+Strong, standard hole, $4096^2$ & 464.67 & 214.08 & 202.02 & 183.46 (local)\\
+Strong, small hole, $4096^2$ & 460.28 & 208.05 & 177.89 & 199.99 (local)\\
+\bottomrule
+\end{tabular}
+\tablecaption{Selected complete contour medians in milliseconds.}
+\normalsize
+
+At $512^2$ every adaptive route lost to dense. At $2048^2$ the local rule cut 4.20 million queries to 165,033 for the strong standard-hole case, but host scheduling and enclosures raised its total to 62.04 ms. Device enclosures reduced that time to 45.21 ms. All 224 route checks matched dense signs and contour vertices, and each retained all four holes.
+
+At $4096^2$ the dense download took about 3 ms in isolated probes and 46 ms in the initial interleaved runs. The cause of the slower regime remains unresolved. In targeted repeats with roughly 3 ms downloads, the strong standard-hole case was nearly tied and dense CUDA won the small-hole case. Dense CUDA remains the default. The adaptive option is useful when measured total time falls on the target workload.
+\end{document}

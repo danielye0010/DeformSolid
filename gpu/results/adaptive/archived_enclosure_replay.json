@@ -1,0 +1,164 @@
+[
+  {
+    "case": "identity_four_hole",
+    "cells": 1024,
+    "policy": "global",
+    "samples": 27071,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "identity_four_hole",
+    "cells": 1024,
+    "policy": "local",
+    "samples": 27071,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "affine_four_hole",
+    "cells": 1024,
+    "policy": "global",
+    "samples": 30211,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "affine_four_hole",
+    "cells": 1024,
+    "policy": "local",
+    "samples": 30211,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "mild_four_hole",
+    "cells": 1024,
+    "policy": "global",
+    "samples": 41263,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "mild_four_hole",
+    "cells": 1024,
+    "policy": "local",
+    "samples": 36018,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 1024,
+    "policy": "global",
+    "samples": 225857,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 1024,
+    "policy": "local",
+    "samples": 91359,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 2048,
+    "policy": "global",
+    "samples": 468586,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 2048,
+    "policy": "local",
+    "samples": 165033,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 512,
+    "policy": "global",
+    "samples": 106451,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_four_hole",
+    "cells": 512,
+    "policy": "local",
+    "samples": 52912,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 1024,
+    "policy": "global",
+    "samples": 223622,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 1024,
+    "policy": "local",
+    "samples": 90192,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 2048,
+    "policy": "global",
+    "samples": 462867,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 2048,
+    "policy": "local",
+    "samples": 163061,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 512,
+    "policy": "global",
+    "samples": 105624,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  },
+  {
+    "case": "strong_small_hole",
+    "cells": 512,
+    "policy": "local",
+    "samples": 52398,
+    "lower": 0,
+    "upper": 0,
+    "error": 0
+  }
+]

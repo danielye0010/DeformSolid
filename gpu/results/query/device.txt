@@ -1,0 +1,32 @@
+6.6.87.2-microsoft-standard-WSL2
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+name, driver_version, memory.total [MiB], pci.bus_id, pcie.link.gen.max, pcie.link.width.max
+NVIDIA GeForce RTX 5070 Ti, 621.14, 16303 MiB, 00000000:01:00.0, 5, 16
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+cmake version 3.28.3
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+CPU(s):                               12
+Model name:                           AMD Ryzen 7 9800X3D 8-Core Processor
+Thread(s) per core:                   2
+Core(s) per socket:                   6
+CPU CORE ONLINE
+  0    0    yes
+  1    0    yes
+  2    1    yes
+  3    1    yes
+  4    2    yes
+  5    2    yes
+  6    3    yes
+  7    3    yes
+  8    4    yes
+  9    4    yes
+ 10    5    yes
+ 11    5    yes
+b9cf38e886518832a46ac3942b8cb2881eac8b83372b5a43e02f9e76c69e57ef  ../course_project/gpu/e1/src/evaluator.cpp
+09d616a013f0db15c6f2cecc02c2d8cbe7dc4d413025a43522f2380eecc5336e  ../course_project/gpu/e1/include/e1.h

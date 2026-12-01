@@ -8,6 +8,12 @@ DeformSolid is a solid modeling course project for cutting and inspecting solids
 
 The application maps an analytic CSG solid through a piecewise trilinear (Q1) finite-element deformation. The boundary mesh follows element interfaces so it can represent changes in surface slope. Manifold computes the 3D differences. Damped Newton inversion evaluates the reference solid at deformed points and provides an independent check on the meshes and sections.
 
+## GPU computing
+
+The [standalone CUDA C++ project](gpu/) evaluates deformed solids in FP64. On an RTX 5070 Ti, 4.20 million dense field queries took 13.56 ms including transfers, compared with 88.32 ms on 12 CPU threads. The [technical report](gpu/docs/DeformSolid_GPU_Technical_Report.pdf) measures contour extraction separately and shows when adaptive sampling pays off.
+
+[GPU results on the project website](https://danielye.net/projects/deform-solid/#gpu-computing)
+
 ## Results
 
 | Test | Result |
