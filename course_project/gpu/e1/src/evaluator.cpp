@@ -148,10 +148,12 @@ bool options_ok(const E1Options& o){return o.abi_version==1&&!o.reserved&&o.max_
 E1_API e1_u32 e1_abi_version(){return 1;}
 E1_API void e1_default_options(E1Options* o){if(!o)return;o->abi_version=1;o->max_iterations=30;o->line_search_steps=8;o->reserved=0;o->field_tolerance=1e-10;}
 E1_API void e1_default_model(e1_u32 id,double radius,E1Model* m,double* h){
-    if(!m||!h)return;m->abi_version=1;m->model_id=id;m->hole_count=4;m->reserved=0;
+    if(!m||!h)return;
+    m->abi_version=1;m->model_id=id;m->hole_count=4;m->reserved=0;
     for(int j=0;j<3;++j){m->lo[j]=1./16;m->hi[j]=15./16;}
     const double data[12]={5./16,1./2,7./256,3./8,1./2,7./256,29./32,11./16,3./128,5./8,9./32,0.};
-    for(int j=0;j<12;++j)h[j]=data[j];h[11]=radius;m->holes=h;
+    for(int j=0;j<12;++j)h[j]=data[j];
+    h[11]=radius;m->holes=h;
 }
 E1_API int e1_evaluate_xyz(const E1Model* m,const E1Options* opt,e1_u64 count,const double* x,const double* y,const double* z,const e1_u8* forced,E1Output* o){
     if(count==0)return 0;
@@ -177,6 +179,7 @@ E1_API int e1_evaluate_nodes(const E1Model* m,const E1Options* opt,const E1Plane
     }return 0;
 }
 E1_API int e1_forward_batch(e1_u32 id,e1_u64 count,const double* x,const double* y,const double* z,double* fx,double* fy,double* fz,double* J){
-    if(!count)return 0;if(id>3||!x||!y||!z||!fx||!fy||!fz||!J)return 1;
+    if(!count)return 0;
+    if(id>3||!x||!y||!z||!fx||!fy||!fz||!J)return 1;
     for(e1_u64 i=0;i<count;++i){V p={{x[i],y[i],z[i]}};if(!finite3(p))return 1;V f=forward(id,p);fx[i]=f[0];fy[i]=f[1];fz[i]=f[2];jacobian(id,p,J+9*i);}return 0;
 }

@@ -1,6 +1,9 @@
 # Paths are configurable; never modifies PATH, VS installations, or SDKs.
 set(CMAKE_SYSTEM_NAME Windows)
-set(E1_LLVM_BIN "D:/UNITY/Unity Hub/6000.2.12f1/Editor/Data/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/llvm" CACHE PATH "Installed native LLVM binary directory")
+set(E1_LLVM_BIN "" CACHE PATH "Installed native LLVM binary directory (pass -DE1_LLVM_BIN=...)")
+if(NOT E1_LLVM_BIN)
+  message(FATAL_ERROR "Set E1_LLVM_BIN to the LLVM bin directory, e.g. -DE1_LLVM_BIN=C:/LLVM/bin")
+endif()
 set(CMAKE_CXX_COMPILER "${E1_LLVM_BIN}/clang++.exe")
 set(CMAKE_AR "${E1_LLVM_BIN}/llvm-ar.exe")
 set(CMAKE_RC_COMPILER "${E1_LLVM_BIN}/llvm-rc.exe")

@@ -6,7 +6,7 @@ DeformSolid GPU evaluates an analytic solid after a piecewise-trilinear deformat
 
 - **Numerical consistency.** CUDA matched the native C++ field values, inverse coordinates, residuals, and classifications on six validated grids totaling 11,024,390 points.
 - **Hardware-aware execution.** Compact structure-of-arrays output, a specialized Newton solve, and asynchronous transfers improve different parts of the workload. At 4.20 million dense queries, the compact CUDA backend took 13.56 ms including transfers, 6.51× faster than the 12-thread C++ baseline.
-- **Dense versus adaptive.** The adaptive experiment reports complete sampled contours. At 2048² cells, local refinement used 25.4× fewer queries for the strongly deformed standard-hole part, while host-scheduled adaptive CUDA took 62.04 ms versus 46.17 ms for dense CUDA. Device-side enclosures brought the adaptive route to 45.21 ms.
+- **Dense versus adaptive.** The adaptive experiment reports complete sampled contours. At 2048² cells, local refinement used 25.4× fewer queries for the strongly deformed standard-hole part, while host-scheduled adaptive CUDA took 62.04 ms versus 46.17 ms for dense CUDA. Device-side enclosures brought the adaptive route to 45.21 ms, on par with dense CUDA. On the CPU, the same refinement was 1.79× faster than dense sampling.
 
 [Technical report](docs/DeformSolid_GPU_Technical_Report.pdf) · [Benchmarks and data](docs/BENCHMARKS.md) · [Throughput](docs/figures/throughput.pdf) · [Adaptive crossover](docs/figures/crossover.pdf)
 

@@ -1,8 +1,21 @@
-"""Thin one-call batch adapter; all per-query math is in e1_native.dll."""
+"""Thin one-call batch adapter; all per-query math is in the native e1 library."""
 from pathlib import Path
 import ctypes as C
+import os
 import numpy as np
 ROOT=Path(__file__).resolve().parent
+REPO=ROOT.parents[2]
+LIBRARY_NAMES=('libe1_native.so','libe1_native.dylib','e1_native.dll')
+
+
+def default_library():
+    """Return $DEFORMSOLID_NATIVE_LIB, or the first built library in the usual build folders."""
+    env=os.environ.get('DEFORMSOLID_NATIVE_LIB')
+    if env:return Path(env)
+    for folder in (REPO/'build'/'native',ROOT/'build_native'):
+        for name in LIBRARY_NAMES:
+            if (folder/name).exists():return folder/name
+    return REPO/'build'/'native'/LIBRARY_NAMES[0]
 MODELS={'identity':0,'affine':1,'nonlinear_mild':2,'nonlinear_high':3}
 D=C.POINTER(C.c_double); U8=C.POINTER(C.c_uint8); U32=C.POINTER(C.c_uint32); U64=C.POINTER(C.c_uint64)
 
@@ -33,7 +46,7 @@ def allocate(count):
 
 class Native:
     def __init__(self,path=None):
-        self.path=Path(path or ROOT/'build_native/e1_native.dll').resolve()
+        self.path=Path(path or default_library()).resolve()
         self.dll=C.CDLL(str(self.path))
         self.dll.e1_abi_version.restype=C.c_uint32
         if self.dll.e1_abi_version()!=1:raise ValueError('ABI version mismatch')

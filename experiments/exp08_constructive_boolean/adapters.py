@@ -90,5 +90,4 @@ def prior_inventory():
         for p in (PROJECT/folder).rglob('*'):
             if p.is_file() and ROOT not in p.parents and not any(s in ('.venv', '.mplconfig', '__pycache__') for s in p.parts):
                 out[str(p)] = sha(p)
-    p = Path(r'D:\Users\31746\Downloads\4th_talor_inverse.pdf'); out[str(p)] = sha(p)
     return out
